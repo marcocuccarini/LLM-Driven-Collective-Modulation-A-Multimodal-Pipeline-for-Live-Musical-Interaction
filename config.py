@@ -21,6 +21,6 @@ K_INTERVAL        = 60    # seconds between analysis cycles
 SIMULATION_DURATION = 600 # seconds for the timed simulation (10 min)
 
 # --- LATENCY THRESHOLDS (ms) ---
-RAMP_HIGH_CONF = 10_000   # ms — used when avg confidence > 0.7
-RAMP_LOW_CONF  = 30_000   # ms — used otherwise
-CONFIDENCE_THRESHOLD = 0.7
+RAMP_HIGH_CONF = 0   # thinked for future implementation
+RAMP_LOW_CONF  = 0   # thinked for future implementation
+CONFIDENCE_THRESHOLD = 0.7 #thinked for future implementation
